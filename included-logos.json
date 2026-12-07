@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "america-mineiro",
+    "name": "America Mineiro (Coelho)",
+    "filename": "america-mineiro-logo-footylogos.png",
+    "sha256": "b463b8954586b37d2fb6ed8fcc35a355e575d5ffb56b365841935f72789e7b70"
+  },
+  {
+    "slug": "athletic",
+    "name": "Athletic (Esquadrão de Aço)",
+    "filename": "athletic-logo-footylogos.png",
+    "sha256": "edb9455c22d027d8184e0e22e5e1bef4fcc744543c9e59fec582d51b0e86d221"
+  },
+  {
+    "slug": "atletico-goianiense",
+    "name": "Atletico Goianiense",
+    "filename": "atletico-goianiense-logo-footylogos.png",
+    "sha256": "4bbedc9b163ae91e985f486050c95d7ce80665c211e4b63d951e25456e711af7"
+  },
+  {
+    "slug": "avai-fc",
+    "name": "Avai FC",
+    "filename": "avai-fc-logo-footylogos.png",
+    "sha256": "1422fe1daf5bf4183f09acc2fa75cd09c5ab902567e9dc7d1195d641b5c2a740"
+  },
+  {
+    "slug": "botafogo-sp",
+    "name": "Botafogo-SP (BFC)",
+    "filename": "botafogo-sp-logo-footylogos.png",
+    "sha256": "ccf64b1f76c2c72032c3dc46726a18c24311e30b19e5ee24f0541a7040dd7ec0"
+  },
+  {
+    "slug": "ceara-sc",
+    "name": "Ceara SC",
+    "filename": "ceara-sc-logo-footylogos.png",
+    "sha256": "f734d6fe54fa1376dc7a4b5e23245b526c00ad6997711db1089d81e1e702852c"
+  },
+  {
+    "slug": "crb",
+    "name": "Clube de Regatas Brasil (CRB)",
+    "filename": "crb-logo-footylogos.png",
+    "sha256": "2e3676dbe7c6e537eb29a2a57c29db5a42c1336d68e3ec93793ce20befcd2ef6"
+  },
+  {
+    "slug": "criciuma",
+    "name": "Criciuma",
+    "filename": "criciuma-logo-footylogos.png",
+    "sha256": "370960096d7790c7198bbbc685abec6d53438a4be1cfe8eb959718e2d85f6c5c"
+  },
+  {
+    "slug": "cuiaba",
+    "name": "Cuiabá",
+    "filename": "cuiaba-logo-footylogos.png",
+    "sha256": "c66cc91cfbc4bd14f008511c144650cd6b1b82f66000e22ace7974b9cf8857c6"
+  },
+  {
+    "slug": "fortaleza",
+    "name": "Fortaleza",
+    "filename": "fortaleza-logo-footylogos.png",
+    "sha256": "93c9ae68ec9128f7d02ca459bc772ff1b9b71208a20a45637a888e0206a0faea"
+  },
+  {
+    "slug": "goias",
+    "name": "Goiás",
+    "filename": "goias-logo-footylogos.png",
+    "sha256": "35e4432f49a13627e34c0f61fc2b1df93b24c2a94216acbd895cb393b53c0569"
+  },
+  {
+    "slug": "gremio-novorizontino",
+    "name": "Gremio Novorizontino",
+    "filename": "gremio-novorizontino-logo-footylogos.png",
+    "sha256": "210aa0e65059413a2aaf4b20c2d35e50ee04ec3bdf05ba2d7aee59d0b2f0bf10"
+  },
+  {
+    "slug": "juventude",
+    "name": "Juventude",
+    "filename": "juventude-logo-footylogos.png",
+    "sha256": "ff8ddf8c70bb0bb21f81f100328d07468f8433a583008c772b2e1997eff03656"
+  },
+  {
+    "slug": "operario-ferroviario",
+    "name": "Operario Ferroviario",
+    "filename": "operario-ferroviario-logo-footylogos.png",
+    "sha256": "7fb14e9c820e7a729fe0656c42da9dfa1e5528f3b80ab7bf793f4a6b1e5e7d16"
+  },
+  {
+    "slug": "sport-recife",
+    "name": "Sport Recife",
+    "filename": "sport-recife-logo-footylogos.png",
+    "sha256": "257a48bdb2e36106d952c6b993054e6ab428484e37447b55fa0a9c94a278ca7b"
+  },
+  {
+    "slug": "vila-nova",
+    "name": "Vila Nova",
+    "filename": "vila-nova-logo-footylogos.png",
+    "sha256": "057e36d420270f71c214a7956ca7c410f78589b06ea1ee77d7ee41ff74b06f9b"
+  },
+  {
+    "slug": "londrina",
+    "name": "Londrina",
+    "filename": "londrina-logo-footylogos.png",
+    "sha256": "fb325d7a7ea757c32002202f562be0102bc5ff06e8fff25d01a9c4e04f79baef"
+  },
+  {
+    "slug": "ponte-preta",
+    "name": "Ponte Preta",
+    "filename": "ponte-preta-logo-footylogos.png",
+    "sha256": "14004387115131b1ed49c7f831685318fc292d1183efff09245b63e33c8a9396"
+  },
+  {
+    "slug": "nautico",
+    "name": "Náutico",
+    "filename": "nautico-logo-footylogos.png",
+    "sha256": "13947909b7d7b48075e965335570f44c41160dbc4cce6a11c0237b1ac2323a1e"
+  },
+  {
+    "slug": "sao-bernardo",
+    "name": "São Bernardo",
+    "filename": "sao-bernardo-logo-footylogos.png",
+    "sha256": "f5e66420f1a1df54c57024f4c8118781fad44a2ef5ab30967278393689d0e936"
+  }
+]
