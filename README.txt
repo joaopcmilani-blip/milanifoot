@@ -1,9 +1,9 @@
-FootyLogos — Bundesliga
+FootyLogos — Champions League
 Season / edition: 2026-27
 Format: PNG
-Included: 18 logo files
-Current collection: 18 available logos
-Published participant information: 18 clubs
+Included: 36 logo files
+Current collection: 36 available logos
+Published participant information: 36 clubs
 
 Each image uses the current stored primary crest. Historical and monochrome variants are excluded, except in a collection specifically dedicated to competition editions.
 Club, competition and federation marks belong to their respective owners.
