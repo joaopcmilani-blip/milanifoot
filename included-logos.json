@@ -1,122 +1,578 @@
 [
   {
-    "slug": "america-mineiro",
-    "name": "America Mineiro (Coelho)",
-    "filename": "america-mineiro-logo-footylogos.png",
-    "sha256": "b463b8954586b37d2fb6ed8fcc35a355e575d5ffb56b365841935f72789e7b70"
+    "slug": "abc-fc",
+    "name": "ABC Futebol Clube",
+    "filename": "abc-fc-logo-footylogos.png",
+    "sha256": "d84e7ae2de1f07cebddb1e2c3a0c74ec470478beb2771c9b05163caeae7b7d32"
   },
   {
-    "slug": "athletic",
-    "name": "Athletic (Esquadrão de Aço)",
-    "filename": "athletic-logo-footylogos.png",
-    "sha256": "edb9455c22d027d8184e0e22e5e1bef4fcc744543c9e59fec582d51b0e86d221"
+    "slug": "abecat-ouvidorense",
+    "name": "ABECAT Ouvidorense",
+    "filename": "abecat-ouvidorense-logo-footylogos.png",
+    "sha256": "dd95e3eda9ed9a123edda4daadfc38842fee228e0ff5214499536920c9b40e66"
   },
   {
-    "slug": "atletico-goianiense",
-    "name": "Atletico Goianiense",
-    "filename": "atletico-goianiense-logo-footylogos.png",
-    "sha256": "4bbedc9b163ae91e985f486050c95d7ce80665c211e4b63d951e25456e711af7"
+    "slug": "agua-santa",
+    "name": "Esporte Clube Água Santa",
+    "filename": "agua-santa-logo-footylogos.png",
+    "sha256": "898e7ac862bb45c0d9bfb84d1a59aa4c5730a8d900ebc4babb13b20d4aca1765"
   },
   {
-    "slug": "avai-fc",
-    "name": "Avai FC",
-    "filename": "avai-fc-logo-footylogos.png",
-    "sha256": "1422fe1daf5bf4183f09acc2fa75cd09c5ab902567e9dc7d1195d641b5c2a740"
+    "slug": "aguia-de-maraba",
+    "name": "Águia de Marabá Futebol Clube",
+    "filename": "aguia-de-maraba-logo-footylogos.png",
+    "sha256": "bed42d72d8f5152d231ddd6f2024eda213f93843c853e5e8b5a9d02cbac2727c"
   },
   {
-    "slug": "botafogo-sp",
-    "name": "Botafogo-SP (BFC)",
-    "filename": "botafogo-sp-logo-footylogos.png",
-    "sha256": "ccf64b1f76c2c72032c3dc46726a18c24311e30b19e5ee24f0541a7040dd7ec0"
+    "slug": "altos",
+    "name": "Associação Atlética de Altos",
+    "filename": "altos-logo-footylogos.png",
+    "sha256": "ff707a7ba489859ef6bd04fc19e738913a6e7738c3c6322ce0dfb935cc445aaf"
   },
   {
-    "slug": "ceara-sc",
-    "name": "Ceara SC",
-    "filename": "ceara-sc-logo-footylogos.png",
-    "sha256": "f734d6fe54fa1376dc7a4b5e23245b526c00ad6997711db1089d81e1e702852c"
+    "slug": "america-rj",
+    "name": "America Football Club (RJ)",
+    "filename": "america-rj-logo-footylogos.png",
+    "sha256": "9201e6e109a3740beb55f537639c037564d53721fb0fa34cb0de2cf5d35084fd"
   },
   {
-    "slug": "crb",
-    "name": "Clube de Regatas Brasil (CRB)",
-    "filename": "crb-logo-footylogos.png",
-    "sha256": "2e3676dbe7c6e537eb29a2a57c29db5a42c1336d68e3ec93793ce20befcd2ef6"
+    "slug": "america-rn",
+    "name": "América de Natal",
+    "filename": "america-rn-logo-footylogos.png",
+    "sha256": "4b3d6c90f0698d6e207927e7b024e8d18df66a46462fe5d243461561bcafb6d7"
   },
   {
-    "slug": "criciuma",
-    "name": "Criciuma",
-    "filename": "criciuma-logo-footylogos.png",
-    "sha256": "370960096d7790c7198bbbc685abec6d53438a4be1cfe8eb959718e2d85f6c5c"
+    "slug": "aparecidense",
+    "name": "Associação Atlética Aparecidense",
+    "filename": "aparecidense-logo-footylogos.png",
+    "sha256": "5f6ad5b6e75f117beb3b0b2e6a4ae9160974bca89c6eac0e7a8d0ed0f4b8ef9e"
   },
   {
-    "slug": "cuiaba",
-    "name": "Cuiabá",
-    "filename": "cuiaba-logo-footylogos.png",
-    "sha256": "c66cc91cfbc4bd14f008511c144650cd6b1b82f66000e22ace7974b9cf8857c6"
+    "slug": "araguaina",
+    "name": "Araguaína Futebol e Regatas",
+    "filename": "araguaina-logo-footylogos.png",
+    "sha256": "d9be8f9e64e5265266b428a9d51c3336fbe5491c0d5077caa8a6b8a207f210d7"
   },
   {
-    "slug": "fortaleza",
-    "name": "Fortaleza",
-    "filename": "fortaleza-logo-footylogos.png",
-    "sha256": "93c9ae68ec9128f7d02ca459bc772ff1b9b71208a20a45637a888e0206a0faea"
+    "slug": "asa-al",
+    "name": "ASA de Arapiraca",
+    "filename": "asa-al-logo-footylogos.png",
+    "sha256": "5c8b665a9dbab15a97df4dc9279d90bfa54d9f48eabbddca9f386a96c12a1802"
   },
   {
-    "slug": "goias",
-    "name": "Goiás",
-    "filename": "goias-logo-footylogos.png",
-    "sha256": "35e4432f49a13627e34c0f61fc2b1df93b24c2a94216acbd895cb393b53c0569"
+    "slug": "atletico-cearense",
+    "name": "Futebol Clube Atlético Cearense",
+    "filename": "atletico-cearense-logo-footylogos.png",
+    "sha256": "f2585744b063207972095ec07b99dfad184f063a8710adc094e49e8ddc2496a6"
   },
   {
-    "slug": "gremio-novorizontino",
-    "name": "Gremio Novorizontino",
-    "filename": "gremio-novorizontino-logo-footylogos.png",
-    "sha256": "210aa0e65059413a2aaf4b20c2d35e50ee04ec3bdf05ba2d7aee59d0b2f0bf10"
+    "slug": "atletico-de-alagoinhas",
+    "name": "Atlético de Alagoinhas",
+    "filename": "atletico-de-alagoinhas-logo-footylogos.png",
+    "sha256": "c55deda00e05e043a74ffe5f8bb688e9bf50a306031c465d30265b3effe72ae9"
   },
   {
-    "slug": "juventude",
-    "name": "Juventude",
-    "filename": "juventude-logo-footylogos.png",
-    "sha256": "ff8ddf8c70bb0bb21f81f100328d07468f8433a583008c772b2e1997eff03656"
+    "slug": "azuriz",
+    "name": "Azuriz FC",
+    "filename": "azuriz-logo-footylogos.png",
+    "sha256": "e9910d5a5357dd681a5b4b64ccd55ebc71f44bd6746a69f954240e7644e83ccb"
   },
   {
-    "slug": "operario-ferroviario",
-    "name": "Operario Ferroviario",
-    "filename": "operario-ferroviario-logo-footylogos.png",
-    "sha256": "7fb14e9c820e7a729fe0656c42da9dfa1e5528f3b80ab7bf793f4a6b1e5e7d16"
+    "slug": "betim",
+    "name": "Betim Futebol",
+    "filename": "betim-logo-footylogos.png",
+    "sha256": "295502fc003d0b4a7fc2c726c04865a429b9c8ef742d7884674bd50efff3ffff"
   },
   {
-    "slug": "sport-recife",
-    "name": "Sport Recife",
-    "filename": "sport-recife-logo-footylogos.png",
-    "sha256": "257a48bdb2e36106d952c6b993054e6ab428484e37447b55fa0a9c94a278ca7b"
+    "slug": "blumenau",
+    "name": "Blumenau Esporte Clube",
+    "filename": "blumenau-logo-footylogos.png",
+    "sha256": "2a3785bee4061c8866c215722e8af26de609d6fa804aeb888486c1e4f3578ea8"
   },
   {
-    "slug": "vila-nova",
-    "name": "Vila Nova",
-    "filename": "vila-nova-logo-footylogos.png",
-    "sha256": "057e36d420270f71c214a7956ca7c410f78589b06ea1ee77d7ee41ff74b06f9b"
+    "slug": "brasil-de-pelotas",
+    "name": "Brasil de Pelotas",
+    "filename": "brasil-de-pelotas-logo-footylogos.png",
+    "sha256": "1fa71e4956217cb72aa96e1b7358bfb282b59f4aed5c77917f039915a9b3547d"
   },
   {
-    "slug": "londrina",
-    "name": "Londrina",
-    "filename": "londrina-logo-footylogos.png",
-    "sha256": "fb325d7a7ea757c32002202f562be0102bc5ff06e8fff25d01a9c4e04f79baef"
+    "slug": "brasiliense",
+    "name": "Brasiliense Futebol Clube",
+    "filename": "brasiliense-logo-footylogos.png",
+    "sha256": "003c1f48db6855ee9e746210f0a0c805c3aef7815b6bdc497e3ec71862b9d361"
   },
   {
-    "slug": "ponte-preta",
-    "name": "Ponte Preta",
-    "filename": "ponte-preta-logo-footylogos.png",
-    "sha256": "14004387115131b1ed49c7f831685318fc292d1183efff09245b63e33c8a9396"
+    "slug": "capital-cf",
+    "name": "Capital Clube de Futebol",
+    "filename": "capital-cf-logo-footylogos.png",
+    "sha256": "6d297de4cf7362b112a2971fc5b4d99a674bf5205fe4210df9f7d4308fcd1f51"
   },
   {
-    "slug": "nautico",
-    "name": "Náutico",
-    "filename": "nautico-logo-footylogos.png",
-    "sha256": "13947909b7d7b48075e965335570f44c41160dbc4cce6a11c0237b1ac2323a1e"
+    "slug": "ceilandia",
+    "name": "Ceilândia Esporte Clube",
+    "filename": "ceilandia-logo-footylogos.png",
+    "sha256": "ae2cad7024ca1be9350735d1ca8497dcdec3cb6fe387d3e0027be6ab85969ff8"
   },
   {
-    "slug": "sao-bernardo",
-    "name": "São Bernardo",
-    "filename": "sao-bernardo-logo-footylogos.png",
-    "sha256": "f5e66420f1a1df54c57024f4c8118781fad44a2ef5ab30967278393689d0e936"
+    "slug": "central-pe",
+    "name": "Central Sport Club",
+    "filename": "central-pe-logo-footylogos.png",
+    "sha256": "a8b90873c53bec60f1f31ed4619e06dfe3353d5080345c7e199ca01b0dab5149"
+  },
+  {
+    "slug": "cianorte",
+    "name": "Cianorte FC",
+    "filename": "cianorte-logo-footylogos.png",
+    "sha256": "9655005b6b10b92db68e911ed35e8fe9a7a67ef344fcddf2f17876edcfd4a379"
+  },
+  {
+    "slug": "crac",
+    "name": "CRAC",
+    "filename": "crac-logo-footylogos.png",
+    "sha256": "7a9fa4e2bf7187f6c5dce52cabf37474eb48632620bad265d2e75c13af4dc341"
+  },
+  {
+    "slug": "csa",
+    "name": "CSA",
+    "filename": "csa-logo-footylogos.png",
+    "sha256": "5ea2989884da5a255b74e2a97f88019b23e85557847ad8a65b2d3eca0b802d38"
+  },
+  {
+    "slug": "cse",
+    "name": "CSE",
+    "filename": "cse-logo-footylogos.png",
+    "sha256": "636589f01af26eb40fac3d23b8591ffe48a3beda79493b9174be9179af4a46ef"
+  },
+  {
+    "slug": "decisao",
+    "name": "Decisão Goiana FC",
+    "filename": "decisao-logo-footylogos.png",
+    "sha256": "208aedfe9cbe87a7888dd375bb006065dd822d282974ea8c25c763b10662f247"
+  },
+  {
+    "slug": "democrata-gv",
+    "name": "Democrata-GV",
+    "filename": "democrata-gv-logo-footylogos.png",
+    "sha256": "771426385b7108e1334b14524f310ce6024931364c6134ffd34d745e3a9c37b5"
+  },
+  {
+    "slug": "fc-cascavel",
+    "name": "FC Cascavel",
+    "filename": "fc-cascavel-logo-footylogos.png",
+    "sha256": "cfaabe250347b7ed6fa4b8d50a5237068c2573002b92f5bfe1fad79d44db5bb9"
+  },
+  {
+    "slug": "ferroviario-ce",
+    "name": "Ferroviário Atlético Clube",
+    "filename": "ferroviario-ce-logo-footylogos.png",
+    "sha256": "b73ffc2c3e0d566679549ed6829178c2a151d550244604501a06d292b112f10c"
+  },
+  {
+    "slug": "fluminense-pi",
+    "name": "Fluminense Esporte Clube",
+    "filename": "fluminense-pi-logo-footylogos.png",
+    "sha256": "053f89dcc9eea9261fe4c26eb571234b0b6c1cde8b1bedbd1140b2fdfa68cacd"
+  },
+  {
+    "slug": "galvez",
+    "name": "Galvez Esporte Clube",
+    "filename": "galvez-logo-footylogos.png",
+    "sha256": "beeecdddd5f0d633d4a9178ff093e11d13f2022f3bb5d46a335736193f86ad6e"
+  },
+  {
+    "slug": "gama",
+    "name": "Sociedade Esportiva do Gama",
+    "filename": "gama-logo-footylogos.png",
+    "sha256": "5b7bf2889177df563d967943a7d89ece08a84cbf58e41e40f2eb8b60e96396a2"
+  },
+  {
+    "slug": "goiatuba",
+    "name": "Goiatuba Esporte Clube",
+    "filename": "goiatuba-logo-footylogos.png",
+    "sha256": "279a0de90c9fb3c2a9c8da8155a145a7b6faa2c3ab69fde87fc683eccc62bbee"
+  },
+  {
+    "slug": "gremio-atletico-sampaio",
+    "name": "Grêmio Atlético Sampaio (GAS)",
+    "filename": "gremio-atletico-sampaio-logo-footylogos.png",
+    "sha256": "5e1946cece05aa7ef5578936151ff6b70033a1a9cfe4b9f1a1facb8ab524eeb4"
+  },
+  {
+    "slug": "guapore",
+    "name": "Guaporé Futebol Clube",
+    "filename": "guapore-logo-footylogos.png",
+    "sha256": "5d1763b45381720b159789f2500c20ce1f68aa72d0cc4f9bba0db907f5364295"
+  },
+  {
+    "slug": "guarany-de-bage",
+    "name": "Guarany de Bagé",
+    "filename": "guarany-de-bage-logo-footylogos.png",
+    "sha256": "1f42841c50e4c655be4ba4af04bcc71691317f6b8b70fa14c77c48c5477bded5"
+  },
+  {
+    "slug": "humaita-ac",
+    "name": "Sport Clube Humaitá",
+    "filename": "humaita-ac-logo-footylogos.png",
+    "sha256": "097a893a67328eef565c3903829abb38da8ada614dcae8ecf860ea8b80099321"
+  },
+  {
+    "slug": "iape",
+    "name": "Instituto de Administração de Projetos Educacionais Futebol Clube",
+    "filename": "iape-logo-footylogos.png",
+    "sha256": "d0dff7c898e25f1f0f777324af210439c3303de86113aab2b46fe6fc56aefea6"
+  },
+  {
+    "slug": "iguatu",
+    "name": "Associação Desportiva Iguatu",
+    "filename": "iguatu-logo-footylogos.png",
+    "sha256": "f90507f504fc7a7b6d032da01e686b915d2a59011b8c55a9e6901688a8967882"
+  },
+  {
+    "slug": "imperatriz",
+    "name": "Sociedade Imperatriz de Desportos",
+    "filename": "imperatriz-logo-footylogos.png",
+    "sha256": "54b3576b90c9ef9d6e89cbdf5ea4a4ef41f9d0cc59ac1218acdd0ae8933985f1"
+  },
+  {
+    "slug": "independencia-ac",
+    "name": "Independência Futebol Clube",
+    "filename": "independencia-ac-logo-footylogos.png",
+    "sha256": "611e7070c7cbc37a98cf3782ff58e56b8c2c979f18977496fc298d18614ad13c"
+  },
+  {
+    "slug": "inhumas",
+    "name": "Inhumas Esporte Clube",
+    "filename": "inhumas-logo-footylogos.png",
+    "sha256": "e94a72ec748fe6b09b9f7ae040e465ac89c90377f3623fc4adf7bc7b1900f448"
+  },
+  {
+    "slug": "ivinhema",
+    "name": "Ivinhema Futebol Clube",
+    "filename": "ivinhema-logo-footylogos.png",
+    "sha256": "2797e2ea17ad20ae7c157fcbb5273753952200781e8a5ce069b3fb6827daba64"
+  },
+  {
+    "slug": "jacuipense",
+    "name": "EC Jacuipense",
+    "filename": "jacuipense-logo-footylogos.png",
+    "sha256": "6135a1bc5062812337012ed3a79028ed5a9211f4762d7e188ca34fabdc5d7df9"
+  },
+  {
+    "slug": "joinville",
+    "name": "Joinville Esporte Clube",
+    "filename": "joinville-logo-footylogos.png",
+    "sha256": "90c060acb638f11ce90f20a91445a7002bf76712bec5a2178c890e987e7b52f8"
+  },
+  {
+    "slug": "juazeirense",
+    "name": "Juazeirense",
+    "filename": "juazeirense-logo-footylogos.png",
+    "sha256": "7183c775fe4dc7c08daa500f0b0d83f8e75627a1a45dd13c333fe1aa200be8a7"
+  },
+  {
+    "slug": "lagarto",
+    "name": "Lagarto FC",
+    "filename": "lagarto-logo-footylogos.png",
+    "sha256": "9831aa5ebec3100e1f1eaa706474779be962b2fa683d474d6298ac14189c5062"
+  },
+  {
+    "slug": "laguna-rn",
+    "name": "Clube Laguna SAF",
+    "filename": "laguna-rn-logo-footylogos.png",
+    "sha256": "04e21aa558c9c7f7838b986084c25ff8bae67441c2662896e728589322d62fd5"
+  },
+  {
+    "slug": "luverdense",
+    "name": "Luverdense Esporte Clube",
+    "filename": "luverdense-logo-footylogos.png",
+    "sha256": "b2d6658efbf37639f5bfcdd0ba5be74d349224eb90c0ed5446b584c52750488f"
+  },
+  {
+    "slug": "madureira",
+    "name": "Madureira Esporte Clube",
+    "filename": "madureira-logo-footylogos.png",
+    "sha256": "dfc5cb26ee6c99e3156b29f98c5f5676fdb3dbdfb18dbc868196122009b7e2bc"
+  },
+  {
+    "slug": "maguary-pe",
+    "name": "Associação Atlética Maguary",
+    "filename": "maguary-pe-logo-footylogos.png",
+    "sha256": "b2a6c75e7962e8cd41edc264f9e96f22e5a94f5c5f8a23a3c80c9c86c750467e"
+  },
+  {
+    "slug": "manauara",
+    "name": "Manauara Esporte Clube",
+    "filename": "manauara-logo-footylogos.png",
+    "sha256": "4c2914e4dd243d8780cf9a138c17cf5a51a35292cf09fb4fdc56aeed980ca642"
+  },
+  {
+    "slug": "manaus",
+    "name": "Manaus Futebol Clube",
+    "filename": "manaus-logo-footylogos.png",
+    "sha256": "dc95b28bad3219e184ddb64e1483c242eb088f233606b6a7088d5788905200c7"
+  },
+  {
+    "slug": "maracana",
+    "name": "Maracanã Esporte Clube",
+    "filename": "maracana-logo-footylogos.png",
+    "sha256": "dcc4f3dc4b9d111713cd7eff7d074520b62edda9c28171410af93fec1383830b"
+  },
+  {
+    "slug": "marcilio-dias",
+    "name": "Marcílio Dias",
+    "filename": "marcilio-dias-logo-footylogos.png",
+    "sha256": "e9632e95dee2a5e877f40a80be013539f138a382bf21ff34bcb0f76a57cbda1a"
+  },
+  {
+    "slug": "marica",
+    "name": "Maricá FC",
+    "filename": "marica-logo-footylogos.png",
+    "sha256": "9a09d6431ff535bbdb246ce24aee87628ad5c9f46e4ce3dc0825acb2b667f6bf"
+  },
+  {
+    "slug": "mixto",
+    "name": "Mixto Esporte Clube",
+    "filename": "mixto-logo-footylogos.png",
+    "sha256": "c26c813f82852983c95c10ec64f662c5afac081728d428073af3eff2a044b1d1"
+  },
+  {
+    "slug": "monte-roraima",
+    "name": "Monte Roraima",
+    "filename": "monte-roraima-logo-footylogos.png",
+    "sha256": "848cf1c67f79afe9dc01e33f9d7581b7141460476170a764c004bc5a597e3369"
+  },
+  {
+    "slug": "moto-club-sao-luis",
+    "name": "Moto Club de São Luís",
+    "filename": "moto-club-sao-luis-logo-footylogos.png",
+    "sha256": "c219420320a6593b6453a29a3967d227d2f067920d66b89c42b84aa4cb5f083c"
+  },
+  {
+    "slug": "nacional-am",
+    "name": "Nacional Futebol Clube",
+    "filename": "nacional-am-logo-footylogos.png",
+    "sha256": "a117965f78725228177d327c7fd1b0ce6123f74c1bfb5e4b99165d29048865e2"
+  },
+  {
+    "slug": "noroeste",
+    "name": "Noroeste",
+    "filename": "noroeste-logo-footylogos.png",
+    "sha256": "f8d429ea06e834763e707320f01da5b392b018c3d36f6d4bcd21db4fbbb0df6b"
+  },
+  {
+    "slug": "nova-iguacu",
+    "name": "Nova Iguaçu FC",
+    "filename": "nova-iguacu-logo-footylogos.png",
+    "sha256": "7caa5327aff4c57f4eeb88eaa0445834c231f43e94a66da40d54054c8d7d45ff"
+  },
+  {
+    "slug": "operario-ms",
+    "name": "Operário-MS",
+    "filename": "operario-ms-logo-footylogos.png",
+    "sha256": "0fe8f3235a092b7d6bb48ee2ff3ae74885aa7c0fc6ec7c0177e2f4efd34aadc4"
+  },
+  {
+    "slug": "oratorio",
+    "name": "Oratório Recreativo Clube",
+    "filename": "oratorio-logo-footylogos.png",
+    "sha256": "1868cbde5c4399add3bfec6f9adfb0c07d40f41f307c12191a02a73d20c63b2a"
+  },
+  {
+    "slug": "parnahyba",
+    "name": "Parnahyba Sport Club",
+    "filename": "parnahyba-logo-footylogos.png",
+    "sha256": "6036798f9424e61549344ef3202c259a0c92d6fb7624608f6e09c94423915b59"
+  },
+  {
+    "slug": "piaui",
+    "name": "Piauí Esporte Clube",
+    "filename": "piaui-logo-footylogos.png",
+    "sha256": "fa9b796d5e926b428e2879103ad332392eb4d8bbe5087003037a515a7b5bc326"
+  },
+  {
+    "slug": "porto-ba",
+    "name": "Porto-BA",
+    "filename": "porto-ba-logo-footylogos.png",
+    "sha256": "7ee0eef1dfa15b9864bc5bef42f53ddfdb582d322fc7b4970a2beb0453307149"
+  },
+  {
+    "slug": "porto-velho",
+    "name": "Porto Velho Esporte Clube",
+    "filename": "porto-velho-logo-footylogos.png",
+    "sha256": "45be996dc1f9a7b08fda2128c03a77e126cae9e43afbe49f48884c008101c1cc"
+  },
+  {
+    "slug": "portuguesa-rj",
+    "name": "Associação Atlética Portuguesa (RJ)",
+    "filename": "portuguesa-rj-logo-footylogos.png",
+    "sha256": "96019617f406247f4b8732c0992dd472babbec1483e36da3ce77cbe475d36751"
+  },
+  {
+    "slug": "portuguesa-sp",
+    "name": "Associação Portuguesa de Desportos",
+    "filename": "portuguesa-sp-logo-footylogos.png",
+    "sha256": "7bcf75b3ad7bbb684484a3f16e4ec07967d13bbcfd1d664ab5488e810107793f"
+  },
+  {
+    "slug": "pouso-alegre",
+    "name": "Pouso Alegre Futebol Clube",
+    "filename": "pouso-alegre-logo-footylogos.png",
+    "sha256": "a7dca7703255beeb096f1b4f8953e624bb6eb8d4e4c259a89b612d1435492b29"
+  },
+  {
+    "slug": "primavera",
+    "name": "Primavera Atlético Clube",
+    "filename": "primavera-logo-footylogos.png",
+    "sha256": "332d01c4a270dfe616208fd30f27e96a03de00381a5003f5461cce90c528b029"
+  },
+  {
+    "slug": "real-noroeste",
+    "name": "Real Noroeste",
+    "filename": "real-noroeste-logo-footylogos.png",
+    "sha256": "6717ff2ef302e26953324727f5022a902803e6104eafba1bb8adfa84cddc7adb"
+  },
+  {
+    "slug": "retro",
+    "name": "Retrô FC",
+    "filename": "retro-logo-footylogos.png",
+    "sha256": "e8cea7315efacc4c1678f2636a8b4cfd5a7a38246235e5ca35339bc8cfc4127c"
+  },
+  {
+    "slug": "rio-branco-es",
+    "name": "Rio Branco-ES",
+    "filename": "rio-branco-es-logo-footylogos.png",
+    "sha256": "2706a4418079d0f0a3330225ee5981ca256290c64d5af15c849f2d721f6ce640"
+  },
+  {
+    "slug": "sampaio-correa-ma",
+    "name": "Sampaio Corrêa Futebol Clube",
+    "filename": "sampaio-correa-ma-logo-footylogos.png",
+    "sha256": "76eb0bf70a8ff359cfc42f0a6c23ad7df3847c742788bcb217959131e414ac12"
+  },
+  {
+    "slug": "sampaio-correa-rj",
+    "name": "Sampaio Corrêa-RJ",
+    "filename": "sampaio-correa-rj-logo-footylogos.png",
+    "sha256": "f6a89ec43ffe963e7a613ca856f65481bc64d22803b6ec3d4466bdb004dcbdf2"
+  },
+  {
+    "slug": "santa-catarina",
+    "name": "Santa Catarina Clube",
+    "filename": "santa-catarina-logo-footylogos.png",
+    "sha256": "a086607e1bc041d01eb30938df6f48f78a780c492bc8d9ebeae2c7ba94d38c62"
+  },
+  {
+    "slug": "sao-jose-rs",
+    "name": "EC São José",
+    "filename": "sao-jose-rs-logo-footylogos.png",
+    "sha256": "66122d30a22544e5984ede245bcb8122462e8dcc1b533b60137375213eb5a0a7"
+  },
+  {
+    "slug": "sao-joseense",
+    "name": "São Joseense",
+    "filename": "sao-joseense-logo-footylogos.png",
+    "sha256": "0ea83c9ac939775016795b089c062671fab8915627ba4bb8447d7f381b1e0be3"
+  },
+  {
+    "slug": "sao-luiz",
+    "name": "EC São Luiz",
+    "filename": "sao-luiz-logo-footylogos.png",
+    "sha256": "84acee6f92a69a2b95ec3123796d52b3e0fb010354e6294996c5fcf1327d4e2a"
+  },
+  {
+    "slug": "sao-raimundo-rr",
+    "name": "São Raimundo-RR",
+    "filename": "sao-raimundo-rr-logo-footylogos.png",
+    "sha256": "1f42c802579193b23c6f044a85af5a7e178fad85d1a40b46eb0ce05e50469749"
+  },
+  {
+    "slug": "sergipe",
+    "name": "Club Sportivo Sergipe",
+    "filename": "sergipe-logo-footylogos.png",
+    "sha256": "fd0d78a607c532c852ad0c0ddefdeaff2cd1f061cdd68398e489219bb915def9"
+  },
+  {
+    "slug": "serra-branca",
+    "name": "Serra Branca EC",
+    "filename": "serra-branca-logo-footylogos.png",
+    "sha256": "25dbe627624cf5ac0ce0f3439ed04b63647f2b6c664a173c145a9bc9762a7b53"
+  },
+  {
+    "slug": "sousa",
+    "name": "Sousa Esporte Clube",
+    "filename": "sousa-logo-footylogos.png",
+    "sha256": "1f0c7e81710e689c4691733a0f1ca6aad2caada4c0578564100feac1a65a9505"
+  },
+  {
+    "slug": "tirol",
+    "name": "Centro de Formação de Atletas Tirol",
+    "filename": "tirol-logo-footylogos.png",
+    "sha256": "5529a557042cf980d40bcd6aed7563179b204d88be54b5a32b728a770ba68b27"
+  },
+  {
+    "slug": "tocantinopolis",
+    "name": "Tocantinópolis Esporte Clube",
+    "filename": "tocantinopolis-logo-footylogos.png",
+    "sha256": "61c83283df3b98f09edaafe52f6e081dfc4eb92dd1c2f5d037ac9a949dbf3ed4"
+  },
+  {
+    "slug": "tombense",
+    "name": "Tombense FC",
+    "filename": "tombense-logo-footylogos.png",
+    "sha256": "5781affb8091b9485b84d0f7ddc4e67b0bb6007c2dee3b6d323a5d0088a5c663"
+  },
+  {
+    "slug": "trem",
+    "name": "Trem Desportivo Clube",
+    "filename": "trem-logo-footylogos.png",
+    "sha256": "0efe33ff4e5ef266e269f9b017e6d5809664f0648879eccbd7ba01f31ce3d5e0"
+  },
+  {
+    "slug": "treze",
+    "name": "Treze FC",
+    "filename": "treze-logo-footylogos.png",
+    "sha256": "991af27098d72ca3ef33ab3647056addf2721f5b7e4c62bd228362278663917f"
+  },
+  {
+    "slug": "tuna-luso",
+    "name": "Tuna Luso Brasileira",
+    "filename": "tuna-luso-logo-footylogos.png",
+    "sha256": "a7c069f622d47b805771c3f90c8fc923756f1ece1f3eb37ed90393f4f570c2d4"
+  },
+  {
+    "slug": "uberlandia",
+    "name": "Uberlândia Esporte Clube",
+    "filename": "uberlandia-logo-footylogos.png",
+    "sha256": "5268724c5f5a3725ae1c4956482719e933c40f33630dbce6df8e9cee8856d60a"
+  },
+  {
+    "slug": "uniao-rondonopolis",
+    "name": "União Esporte Clube",
+    "filename": "uniao-rondonopolis-logo-footylogos.png",
+    "sha256": "142c2a90c1045aeef36498d6be27b2cba6a910fb038c64e4629b6e847a4141ee"
+  },
+  {
+    "slug": "varzea-grande",
+    "name": "Várzea Grande Esporte Clube",
+    "filename": "varzea-grande-logo-footylogos.png",
+    "sha256": "b89533ab43e28fe1cc1f746c53d907e4dea5a27b6c882ca912479fd82a0bb822"
+  },
+  {
+    "slug": "velo-clube",
+    "name": "Velo Clube",
+    "filename": "velo-clube-logo-footylogos.png",
+    "sha256": "bcfcdb375970de832e36104bcfe0254e4d96b30738cf98d02e8345c34cf361f6"
+  },
+  {
+    "slug": "vitoria-es",
+    "name": "Vitória-ES",
+    "filename": "vitoria-es-logo-footylogos.png",
+    "sha256": "537f7732d340bca5dfc11aaa5e12ae4ecea1f9709f4b2cafa709c163650a56f3"
+  },
+  {
+    "slug": "xv-de-piracicaba",
+    "name": "XV de Piracicaba",
+    "filename": "xv-de-piracicaba-logo-footylogos.png",
+    "sha256": "90a12a54c261f086935e859a4519af858f337729a7c85fd1a939c6b2003426d3"
   }
 ]
